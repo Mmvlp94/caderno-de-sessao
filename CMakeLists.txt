@@ -31,7 +31,7 @@ juce_add_plugin(CadernoDeSessao
     PLUGIN_MANUFACTURER_CODE Mnpd
     PLUGIN_CODE Cds1
     FORMATS VST3
-    PRODUCT_NAME "Caderno de Sessao"
+    PRODUCT_NAME "Meia Noite Caderno"
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE

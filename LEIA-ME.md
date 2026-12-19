@@ -1,4 +1,4 @@
-# Caderno de Sessão (VST3)
+# Meia Noite Caderno (VST3)
 
 Plugin da Meia Noite Produções para guardar os comentários do cliente presos ao tempo da música, dentro do próprio projeto da DAW.
 
